@@ -1,0 +1,190 @@
+:root {
+  --navy: #0c2340;
+  --paper: #f6f2e9;
+  --ink: #222018;
+  --sub: #7c7464;
+  --line: #e4ddcd;
+  --shu: #c8453b;
+  --moss: #4f7a5b;
+}
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.8;
+  -webkit-font-smoothing: antialiased;
+}
+.mincho {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif;
+}
+.brand-bar {
+  background: var(--navy);
+  color: #fff;
+  padding: 14px 22px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.brand-bar .seal {
+  width: 32px;
+  height: 32px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #d24d43, #c8453b, #a8352c);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-weight: 700;
+  font-size: 17px;
+  transform: rotate(2.5deg);
+  box-shadow: 0 2px 6px rgba(200, 69, 59, 0.4);
+}
+.brand-bar a {
+  color: #fff;
+  text-decoration: none;
+}
+.brand-bar .wordmark {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-weight: 600;
+  font-size: 18px;
+  letter-spacing: 0.08em;
+}
+.brand-bar .wordmark .small {
+  font-size: 14px;
+  margin-left: 4px;
+  letter-spacing: 0.04em;
+}
+.brand-bar .tagline {
+  font-size: 11px;
+  color: #c7cee0;
+  margin-left: auto;
+}
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 30px 22px 80px;
+}
+h1 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-size: 28px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 30px 0 8px;
+  letter-spacing: 0.02em;
+}
+.updated {
+  font-size: 12.5px;
+  color: var(--sub);
+  margin-bottom: 30px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 14px;
+}
+h2 {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 36px 0 10px;
+  padding-left: 10px;
+  border-left: 3px solid var(--shu);
+}
+h3 {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 22px 0 6px;
+}
+p {
+  margin: 10px 0 14px;
+}
+table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 14px 0;
+  font-size: 13.5px;
+}
+th, td {
+  border: 1px solid var(--line);
+  padding: 8px 10px;
+  text-align: left;
+}
+th {
+  background: rgba(124, 116, 100, 0.10);
+  font-weight: 600;
+}
+ul, ol {
+  padding-left: 26px;
+}
+li {
+  margin: 4px 0;
+}
+.contact-box {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 16px 18px;
+  margin: 24px 0;
+  font-size: 13.5px;
+}
+.contact-box strong {
+  display: block;
+  margin-bottom: 6px;
+}
+.nav-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 24px 0;
+}
+.nav-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 20px 22px;
+  text-decoration: none;
+  color: var(--ink);
+  transition: transform 0.06s, box-shadow 0.2s;
+}
+.nav-card:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.06);
+}
+.nav-card .label {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  font-size: 17px;
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+.nav-card .note {
+  font-size: 12px;
+  color: var(--sub);
+}
+.hero {
+  text-align: center;
+  padding: 40px 16px 24px;
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 20px;
+}
+.hero h1 {
+  font-size: 30px;
+  margin: 8px 0 4px;
+}
+.hero .sub {
+  font-size: 13px;
+  color: var(--sub);
+  letter-spacing: 0.05em;
+}
+footer {
+  border-top: 1px solid var(--line);
+  padding: 22px;
+  text-align: center;
+  font-size: 11.5px;
+  color: var(--sub);
+}
